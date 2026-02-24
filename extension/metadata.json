@@ -1,0 +1,9 @@
+{
+  "name": "Pop!_OS Corner Window Resizer",
+  "description": "Enlarge window corner hitboxes for easier diagonal resizing.",
+  "uuid": "popos-corner-window@jules.extension",
+  "shell-version": [
+    "46"
+  ],
+  "url": "https://github.com/pop-os/popos-corner-window"
+}
